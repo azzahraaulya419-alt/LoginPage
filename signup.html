@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Sign Up</title>
+    <link rel="stylesheet" href="src/output.css" />
+  </head>
+  <body class="min-h-screen flex items-center justify-center bg-gray-100">
+    <div class="bg-blue-200 w-96 p-8 rounded-3xl shadow-lg">
+      <h1 class="text-center text-2xl font-semibold text-blue-900 mb-6">
+        Sign Up
+      </h1>
+
+      <form class="space-y-4">
+        <input
+          type="email"
+          placeholder="Email"
+          class="w-full px-4 py-2 rounded-full bg-blue-100 placeholder-gray-500 focus:outline-none"
+        />
+
+        <input
+          type="text"
+          placeholder="Username"
+          class="w-full px-4 py-2 rounded-full bg-blue-100 placeholder-gray-500 focus:outline-none"
+        />
+
+        <input
+          type="password"
+          placeholder="Password"
+          class="w-full px-4 py-2 rounded-full bg-blue-100 placeholder-gray-500 focus:outline-none"
+        />
+
+        <input
+          type="password"
+          placeholder="Confirm password"
+          class="w-full px-4 py-2 rounded-full bg-blue-100 placeholder-gray-500 focus:outline-none"
+        />
+
+        <button
+          type="submit"
+          class="w-full mt-4 py-2 rounded-full bg-blue-300 text-blue-900 font-semibold hover:bg-blue-400 transition"
+        >
+          Create Account
+        </button>
+      </form>
+
+      <p class="text-center text-sm text-gray-600 mt-4">
+        Already have an account?
+        <span class="text-blue-800 font-medium cursor-pointer">Sign in</span>
+      </p>
+    </div>
+  </body>
+</html>
